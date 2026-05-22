@@ -1,0 +1,46 @@
+2026-04-01 00:00:00.000	Ativos Adquirencia	Week 01	2748844
+2026-03-01 00:00:00.000	Ativos Adquirencia	Week 01	2737919
+2025-05-01 00:00:00.000	Ativos Adquirencia	Week 01	2863762
+2026-05-01 00:00:00.000	Ativos Adquirencia	Week 01	2759865
+2025-05-01 00:00:00.000	Ativos Banking	Week 01	7925520
+2026-03-01 00:00:00.000	Ativos Banking	Week 01	8021503
+2026-04-01 00:00:00.000	Ativos Banking	Week 01	8001481
+2026-05-01 00:00:00.000	Ativos Banking	Week 01	8025635
+2026-03-01 00:00:00.000	Ativos Banking+Adquirencia	Week 01	8183299
+2025-05-01 00:00:00.000	Ativos Banking+Adquirencia	Week 01	8127868
+2026-04-01 00:00:00.000	Ativos Banking+Adquirencia	Week 01	8167008
+2026-05-01 00:00:00.000	Ativos Banking+Adquirencia	Week 01	8192208
+2026-03-01 00:00:00.000	Ativos Rentaveis Banking	Week 01	4853433
+2026-05-01 00:00:00.000	Ativos Rentaveis Banking	Week 01	4815559
+2025-05-01 00:00:00.000	Ativos Rentaveis Banking	Week 01	4635993
+2026-04-01 00:00:00.000	Ativos Rentaveis Banking	Week 01	4838341
+2025-05-01 00:00:00.000	Ativos Rentaveis Banking+Adquirencia	Week 01	6159715
+2026-04-01 00:00:00.000	Ativos Rentaveis Banking+Adquirencia	Week 01	6251485
+2026-03-01 00:00:00.000	Ativos Rentaveis Banking+Adquirencia	Week 01	6251819
+2026-05-01 00:00:00.000	Ativos Rentaveis Banking+Adquirencia	Week 01	6239710
+2026-04-01 00:00:00.000	Ativos Rentaveis Banking+Saldo	Week 01	4558829
+2026-03-01 00:00:00.000	Ativos Rentaveis Banking+Saldo	Week 01	4576036
+2026-05-01 00:00:00.000	Ativos Rentaveis Banking+Saldo	Week 01	6209198
+2025-05-01 00:00:00.000	Ativos Rentaveis Banking+Saldo	Week 01	4416457
+2025-05-01 00:00:00.000	Ativos Rentaveis Cartao Credito	Week 01	268499
+2026-03-01 00:00:00.000	Ativos Rentaveis Cartao Credito	Week 01	313041
+2026-05-01 00:00:00.000	Ativos Rentaveis Cartao Credito	Week 01	312381
+2026-04-01 00:00:00.000	Ativos Rentaveis Cartao Credito	Week 01	324287
+2026-03-01 00:00:00.000	Ativos Rentaveis Cartao Debito	Week 01	1246198
+2026-05-01 00:00:00.000	Ativos Rentaveis Cartao Debito	Week 01	1181611
+2025-05-01 00:00:00.000	Ativos Rentaveis Cartao Debito	Week 01	1416742
+2026-04-01 00:00:00.000	Ativos Rentaveis Cartao Debito	Week 01	1219373
+2026-05-01 00:00:00.000	Ativos Rentaveis Conta Digital	Week 01	1659339
+2026-03-01 00:00:00.000	Ativos Rentaveis Conta Digital	Week 01	1697077
+2025-05-01 00:00:00.000	Ativos Rentaveis Conta Digital	Week 01	1730238
+2026-04-01 00:00:00.000	Ativos Rentaveis Conta Digital	Week 01	1655781
+2026-03-01 00:00:00.000	Ativos Rentaveis Investimentos	Week 01	2424510
+2025-05-01 00:00:00.000	Ativos Rentaveis Investimentos	Week 01	2107823
+2026-05-01 00:00:00.000	Ativos Rentaveis Investimentos	Week 01	2417411
+2026-04-01 00:00:00.000	Ativos Rentaveis Investimentos	Week 01	2445599
+2026-03-01 00:00:00.000	Ativos Rentaveis Seguros	Week 01	640631
+2026-05-01 00:00:00.000	Ativos Rentaveis Seguros	Week 01	689394
+2026-04-01 00:00:00.000	Ativos Rentaveis Seguros	Week 01	657370
+2025-05-01 00:00:00.000	Ativos Rentaveis Seguros	Week 01	446370
+2026-05-01 00:00:00.000	Ativos Saldo > 100	Week 01	3529416
+2026-05-01 00:00:00.000	Saldo Total	Week 01	12884843
